@@ -1,0 +1,43 @@
+setcpm(70/4)
+
+
+piano: n(irand(24).seg("<2 4>").rib(128, 4))
+  .scale("g:major").s("piano")
+  .vel(rand.range(.015,.17)).pan(1)
+  .room(.8).size(10)
+
+sine: n(irand(12).seg("<4 8>").rib(128, 4).early(.25))
+  .scale("g:major").s("sine")
+  .vel(rand.rib(12,4).range(.15,.5))
+  .pan(0.25)
+
+
+kick: s("sbd!2").clip(.4).vel(rand.rib(22,4).range(.3,.5)).room(.025)
+snare: s("- sd - sd").clip(.1)
+  .vel(rand.rib(122,4).range(.2,.4))
+  .room(.025)
+  .pan(.25)
+
+hat: s("hh!8")
+.vel(rand.rib(122,4).range(.2,.4).add("[.5 0 0 -]!3"))
+  .room(".025 .1")
+  .pan(.7)
+
+
+sawsup: n("-14!16").scale("g:major").s("supersaw")
+  .clip(.8).fm(2).fmh(.12)
+  .vel(rand.rib(22,4).range(.3,.5))
+
+
+waves: n("-14").scale("g:major").s("saw")
+  .clip(.4).fm(2).fmh(.12)
+  .vel(rand.rib(22,4).range(.3,.5)).room(2)
+  .lpf(5000).lfo()
+
+
+// strings: n("<0 4 0 2>").scale("g:major").s("supersaw")
+//   .vel(rand.rib(22,4).range(.3,.5))
+
+
+bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
+  .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
