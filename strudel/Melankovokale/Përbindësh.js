@@ -29,14 +29,17 @@ sawsup: n("-14!16").scale("g:major").s("supersaw")
   .vel(rand.rib(22,4).range(.3,.5))
 
 
-waves: n("-14").scale("g:major").s("saw")
-  .clip(.4).fm(2).fmh(.12)
-  .vel(rand.rib(22,4).range(.3,.5)).room(2)
-  .lpf(5000).lfo()
+// waves: n("-14").scale("g:major").s("saw")
+//   .clip(.4).fm(2).fmh(.12)
+//   .vel(rand.rib(22,4).range(.3,.5)).room(2)
+//   .lpf(5000).lfo()
 
 
-strings: n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("supersaw")
-  .vel(rand.rib(22,4).range(.13,.25)).pan(.99).hpf(1400)
+const farstring =  n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("saw")
+  .vel(rand.rib(22,4).range(.1,.125));
+
+strl: farstring.hpf(100).pan(.01)
+strr: farstring.hpf(2400).early(.125).pan(.99)
 
 
 bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
