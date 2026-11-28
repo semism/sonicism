@@ -1,7 +1,7 @@
 setcpm(70/4)
 
 
-piano: n(irand(24).seg("<2 4>").rib(128, 4))
+piano: n(irand(24).seg("<2 4>").rib(128, 4).add("<0 2 3 4>/4"))
   .scale("g:major").s("piano")
   .vel(rand.range(.015,.17)).pan(1)
   .room(.8).size(10)
@@ -36,7 +36,7 @@ waves: n("-14").scale("g:major").s("saw")
 
 
 strings: n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("supersaw")
-  .vel(rand.rib(22,4).range(.13,.25)).pan(.99)
+  .vel(rand.rib(22,4).range(.13,.25)).pan(.99).hpf(1400)
 
 
 bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
