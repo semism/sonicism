@@ -35,8 +35,8 @@ waves: n("-14").scale("g:major").s("saw")
   .lpf(5000).lfo()
 
 
-// strings: n("<0 4 0 2>").scale("g:major").s("supersaw")
-//   .vel(rand.rib(22,4).range(.3,.5))
+strings: n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("supersaw")
+  .vel(rand.rib(22,4).range(.13,.25)).pan(.99)
 
 
 bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
