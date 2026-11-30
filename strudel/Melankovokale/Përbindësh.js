@@ -29,10 +29,10 @@ sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
   .vel(rand.rib(22,4).range(.3,.5))
 
 
-waves: n("-14").scale("g:major").s("saw")
-  .clip(.4).fm(2).fmh(.12)
-  .vel(rand.rib(22,4).range(.13,.15)).room(2)
-  .lpf(5000).lfo()
+// waves: n("-14").scale("g:major").s("saw")
+//   .clip(.4).fm(2).fmh(.12)
+//   .vel(rand.rib(22,4).range(.13,.15)).room(2)
+//   .lpf(5000).lfo()
 
 
 const farstring =  n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("saw")
@@ -42,5 +42,21 @@ strl: farstring.hpf(100).pan(.01)
 strr: farstring.hpf(2400).early(.125).pan(.99)
 
 
-_bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
-  .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
+// bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
+//   .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
+
+
+// oj hon e zbeht
+// a u folish kitve
+// a u folish nisoj
+// nisoj si mu
+
+// oj non e njer
+// a va falish kitve
+// a va falish nisoj
+// nisoj si mu
+
+
+//e kujtova se sjom i gjithefuqishem
+//mbanja mend se sjom i gjithefuqishem
+//de gaboj, de daboj prap, de gaboj
