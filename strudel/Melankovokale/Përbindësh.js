@@ -24,15 +24,15 @@ hat: s("hh!8")
   .pan(.7)
 
 
-sawsup: n("-14!16").scale("g:major").s("supersaw")
-  .clip(.8).fm(2).fmh(.12)
+sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
+  .clip(.8).fm(2).fmh(2)
   .vel(rand.rib(22,4).range(.3,.5))
 
 
-// waves: n("-14").scale("g:major").s("saw")
-//   .clip(.4).fm(2).fmh(.12)
-//   .vel(rand.rib(22,4).range(.3,.5)).room(2)
-//   .lpf(5000).lfo()
+waves: n("-14").scale("g:major").s("saw")
+  .clip(.4).fm(2).fmh(.12)
+  .vel(rand.rib(22,4).range(.13,.15)).room(2)
+  .lpf(5000).lfo()
 
 
 const farstring =  n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("saw")
