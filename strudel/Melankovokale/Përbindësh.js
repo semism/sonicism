@@ -13,6 +13,7 @@ sine: n(irand(12).seg("<4 8>").rib(128, 4).early(.25))
 
 
 kick: s("sbd!2").clip(.4).vel(rand.rib(22,4).range(.3,.5)).room(.025)
+rim: s("- - - rim").early(.05).vel(.2).pan(.25)
 snare: s("- sd - sd").clip(.1)
   .vel(rand.rib(122,4).range(.2,.4))
   .room(.025)
