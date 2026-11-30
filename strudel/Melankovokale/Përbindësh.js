@@ -30,10 +30,10 @@ sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
   .vel(rand.rib(22,4).range(.3,.5))
 
 
-// waves: n("-14").scale("g:major").s("saw")
-//   .clip(.4).fm(2).fmh(.12)
-//   .vel(rand.rib(22,4).range(.13,.15)).room(2)
-//   .lpf(5000).lfo()
+waves: n("-14").scale("g:major").s("saw")
+  .clip(.4).fm(2).fmh(.12)
+  .vel(rand.rib(22,4).range(.23,.45)).room(2)
+  .lpf(5000).lfo()
 
 
 const farstring =  n("<0 4 0 2>".add("<0 2 3 4>/4")).scale("g:major").s("saw")
@@ -59,4 +59,4 @@ strr: farstring.hpf(2400).early(.125).pan(.99)
 
 // shembullor i shqkelqyeshem
 // mbaje mend se sije i gjithefuqishem
-// zde gaboj prap mfal x4
+// de gaboj, de daboj prap, de gaboj
