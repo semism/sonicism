@@ -60,3 +60,9 @@ bass: n("<0 -2 5 3>!8".add(-14)).scale("g:major").s("sine")
 // shembullor i shqkelqyeshem
 // mbaje mend se sije i gjithefuqishem
 // de gaboj, de daboj prap, de gaboj
+// de gaboj, de daboj mfal, de gaboj
+
+
+// shekullor i rendsishem
+// mbaje mend se sije i gjitheperhershem
+// de harroj, de harroj prap, de harroj
