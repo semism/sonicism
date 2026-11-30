@@ -59,4 +59,4 @@ strr: farstring.hpf(2400).early(.125).pan(.99)
 
 // shembullor i shqkelqyeshem
 // mbaje mend se sije i gjithefuqishem
-// de gaboj, de daboj prap, de gaboj
+// zde gaboj prap mfal x4
