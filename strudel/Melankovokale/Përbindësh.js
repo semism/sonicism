@@ -15,7 +15,7 @@ sine: n(irand(12).seg("<4 8>").rib(128, 4).early(.25))
 kick: s("sbd!2").clip(.4).vel(rand.rib(22,4).range(.3,.5)).room(.025)
 
 white: s("- - - <white [cr!2]>").vel(.2).clip(.3).early(.25)
-  .pan(1).env({ c: "pan", da: -.5, a: .2, s: .5 , rel:0 })
+  .pan(1).env({ c: "pan", da: -.5, a: .2, s: 1 , rel:0 })
   .lpf(500).env({ c: "lpf", da: 12000, a: .2, s: .5, rel:0 })
 
 rim: s("- - - - rim - rim rim").early(.05).vel(.15).pan(.25)
@@ -33,7 +33,7 @@ hat: s("hh!8")
 
 sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
   .unison(4)
-  .clip(.8 | 1).fm(2).fmh(2)
+  .clip(wchoose([.8,.2],[1,.8])).fm(2).fmh(2)
   .vel(rand.rib(22,4).range(.3,.5))
 
 
