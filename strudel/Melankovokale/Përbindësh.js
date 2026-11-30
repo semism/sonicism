@@ -25,6 +25,7 @@ hat: s("hh!8")
 
 
 sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
+  .unison(4)
   .clip(.8 | 1).fm(2).fmh(2)
   .vel(rand.rib(22,4).range(.3,.5))
 
@@ -58,5 +59,4 @@ strr: farstring.hpf(2400).early(.125).pan(.99)
 
 // shembullor i shqkelqyeshem
 // mbaje mend se sije i gjithefuqishem
-
 // de gaboj, de daboj prap, de gaboj
