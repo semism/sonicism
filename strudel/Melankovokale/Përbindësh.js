@@ -56,7 +56,7 @@ strr: farstring.hpf(2400).early(.125).pan(.99)
 // a va falish nisoj
 // nisoj si mu
 
+// shembullor i shqkelqyeshem
+// mbaje mend se sije i gjithefuqishem
 
-//e kujtova se sjom i gjithefuqishem
-//mbanja mend se sjom i gjithefuqishem
-//de gaboj, de daboj prap, de gaboj
+// de gaboj, de daboj prap, de gaboj
