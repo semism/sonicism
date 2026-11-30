@@ -25,7 +25,7 @@ hat: s("hh!8")
 
 
 sawsup: n("-14!16".add("<0 -2 5 3>")).scale("g:major").s("supersaw")
-  .clip(.8).fm(2).fmh(2)
+  .clip(.8 | 1).fm(2).fmh(2)
   .vel(rand.rib(22,4).range(.3,.5))
 
 
@@ -42,5 +42,5 @@ strl: farstring.hpf(100).pan(.01)
 strr: farstring.hpf(2400).early(.125).pan(.99)
 
 
-bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
+_bass: n("<0 4 0 2>!8".add(-14)).scale("g:major").s("sine")
   .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
