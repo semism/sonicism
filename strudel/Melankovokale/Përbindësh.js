@@ -14,11 +14,11 @@ sine: n(irand(12).seg("<4 8>").rib(128, 4).early(.25))
 
 kick: s("sbd!2").clip(.4).vel(rand.rib(22,4).range(.3,.5)).room(.025)
 
-white: s("- - - white").vel(.2).clip(.3).early(.25)
-  .pan(0).env({ c: "pan", da: .9, a: .2, s: .5 , rel:0 })
+white: s("- - - <white [cr!2]>").vel(.2).clip(.3).early(.25)
+  .pan(1).env({ c: "pan", da: -.5, a: .2, s: .5 , rel:0 })
   .lpf(500).env({ c: "lpf", da: 12000, a: .2, s: .5, rel:0 })
 
-rim: s("- - - - rim - rim rim").early(.05).vel(.2).pan(.25)
+rim: s("- - - - rim - rim rim").early(.05).vel(.15).pan(.25)
 
 snare: s("- sd - sd").clip(.1)
   .vel(rand.rib(122,4).range(.2,.4))
