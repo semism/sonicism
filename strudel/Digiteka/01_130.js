@@ -1,18 +1,10 @@
 setcpm(130/4)
 
-const scale = "b:major"
+const scale = "b:minor"
 
 kick: s("bd:1!4")
-snare: s("- sd - [sd sd]").speed(1)
-hat: s("- hh - [oh hh]")
-
-
-toms: s("lt!16").bank("dr220")
-  .speed(rand.range(.55,.7).rib(22,2))
-  .sometimesBy(.15, ply("2"))
-  .gain(rand.range(.3,0).rib(55,2))
-  .pan(rand.range(1,0).rib(55,2))
-  .early(rand.range(-.001,.001)).room(.1)
+snare: s("- sd - sd").velocity(rand.range(.7,1).rib(799,16))
+hat: s("<rd [rd!2]> rd [rd!2] [rd!2]").velocity(rand.range(.7,1).rib(199,16))
 
 
 acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
@@ -21,6 +13,7 @@ acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .dec(.4)
   .velocity(`.4@4 1`)
   .distort("3:.8")
+  // .clip(rand.range(.4,.5).rib(22,4)) //on off
 
 
 saw: n("0!16").scale(scale).s("saw")
