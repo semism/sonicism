@@ -1,6 +1,6 @@
 setcpm(130/4)
 
-const scale = "<b:minor a:minor>"
+const scale = "<b:minor g:minor>"
 
 kick: s("bd:1!4")
 snare: s("- sd - sd").velocity(rand.range(.7,1).rib(799,16))
@@ -13,7 +13,7 @@ acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .dec(.4)
   .velocity(`.4@4 1`)
   .distort("3:.8")
-  // .clip(rand.range(.4,.5).rib(22,4)) //on off
+  .clip(rand.range(.4,.5).rib(22,4)) //on off
 
 
 saw: n("0!16").scale(scale).s("saw")
@@ -31,9 +31,10 @@ supersaw_right: n("0!16".late(.01)).scale(scale).s("supersaw")
 subbass: n("0!16".add(-7)).scale(scale).s("sine")
   .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
 
-saw2: n("0!16".add(-14)).scale(scale).s("saw")
+saw2: n("0!16").scale(scale).s("saw")
   .clip(rand.range(.8,1.2).rib(22,4))
-  .lpf(sine.range(200, 500).slow(64)).lpenv(3)
+  .lpf(sine.range(1600, 2000).slow(64)).lpenv(3)
+  .fm(200).fmh(.2).pan(1).late(.05)
 
 
 
