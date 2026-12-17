@@ -1,10 +1,36 @@
 setcpm(130/4)
 
 const scale = "<b:minor g:minor>"
+const bank = "d70"
 
-kick: s("bd:1!4")
-snare: s("- sd - sd").velocity(rand.range(.7,1).rib(799,16))
-hat: s("<rd [rd!2]> rd [rd!2] [rd!2]").velocity(rand.range(.7,1).rib(199,16))
+register('lift', (pat) => pat.room(.5).size(4).roomfade(.12))
+
+kick: s(`
+         bd - bd -
+         - - - - 
+         - - - -
+         - bd bd -
+         `).bank(bank).lift()
+
+snare: s(`
+- <-!3 sd> - -
+sd - - sd
+- sd - -
+sd - <-!2 sd> sd
+`).bank(bank).lift()
+  .velocity(rand.range(.7,1).rib(799,16))
+
+
+hat: s("hh!8").bank(bank).lift()
+  .velocity(rand.range(.4,1).rib(499,16)).pan(.25)
+
+clap: s("- - - [- cp]").bank(bank).lift()
+  .velocity(rand.range(.7,1).rib(499,16)).pan(.25)
+
+oh: s("- - - -  - - - -  - - <rd> -  - - - -").lift()
+
+rd: s("rd!8").bank(bank).lift()
+  .velocity(rand.range(.1,.2).rib(499,16)).pan(.75)
 
 
 acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
