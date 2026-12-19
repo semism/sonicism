@@ -37,7 +37,7 @@ acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .dec(.4)
   .velocity(`.4@4 1`)
   .distort("3:.8")
-  .clip(rand.range(.4,.5).rib(22,4)) //on off
+  .clip(rand.range(.4,1.2).rib(22,4)) //on off
 
 
 saw: n("0!16").scale(scale).s("saw")
@@ -61,6 +61,16 @@ saw2: n("0!16").scale(scale).s("saw")
   .fm(200).fmh(.2).pan(1).late(.05)
 
 
+breaker:n(`
+0 - 0 -
+4 - - 4
+- 4 - -
+4 - <-!16 4> 4
+`.add(14))
+ .scale(scale).s("sine")
+ .clip(".3 |.5 | .6 | 1 | 1.25 | 1.5".fast(8))
+ .echo(4, 1/4, .5)
+ .room(.5)
 
 
 
