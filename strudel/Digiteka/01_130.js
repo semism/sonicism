@@ -52,8 +52,8 @@ supersaw_right: n("0!16".late(.01)).scale(scale).s("supersaw")
   .gain(rand.range(.2,.4).rib(22,4)).pan(.65)
 
 
-subbass: n("0!16".add(-7)).scale(scale).s("sine")
-  .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(2)
+subbass: n("0!16".add(-14)).scale(scale).s("sine")
+  .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(3)
 
 saw2: n("0!16").scale(scale).s("saw")
   .clip(rand.range(.8,1.2).rib(22,4))
@@ -61,16 +61,16 @@ saw2: n("0!16").scale(scale).s("saw")
   .fm(200).fmh(.2).pan(1).late(.05)
 
 
-breaker:n(`
-0 - 0 -
-4 - - 4
-- 4 - -
-4 - <-!16 4> 4
-`.add(14))
- .scale(scale).s("sine")
- .clip(".3 |.5 | .6 | 1 | 1.25 | 1.5".fast(8))
- .echo(4, 1/4, .5)
- .room(.5)
+// breaker:n(`
+// 0 - 0 -
+// 4 - - 4
+// - 4 - -
+// 4 - <-!16 4> 4
+// `.add(14))
+//  .scale(scale).s("sine")
+//  .clip(".3 |.5 | .6 | 1 | 1.25 | 1.5".fast(8))
+//  .echo(4, 1/4, .5)
+//  .room(.5)
 
 
 
