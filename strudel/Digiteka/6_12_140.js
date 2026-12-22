@@ -55,12 +55,13 @@ bass: n("-14!16").scale(scale).s("saw").orbit(2)
   .delay(".25 | .5")
   .distort(2)
 
-the_machine: n(irand(24).seg(12).rib(30, 4).add(-7)).scale(scale).s("supersaw").orbit(2)
+the_machine: n(irand(12).rib(432, 4).struct("x@5 - x@2 - x@3").add(-7))
+  .scale(scale).s("supersaw").orbit(2)
   .att(0).rel(0.05).room(1).size(4)
   .fm(20).fmh(.5)
-  .velocity(rand.seed(3))
+  .velocity(rand.range(.5,1).rib(32,4).seed(3))
   .degrade().seed(1)
-  .pan(.7)
+  .pan(rand.rib(32,4).seed(2))
   .lpf(5600)
 
 
