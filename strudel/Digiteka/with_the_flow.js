@@ -62,6 +62,7 @@ intro_lead: note(`- - - g4 e5@2 g5
   .pdec(`.1@35
          .1@4 .4@6 .1@2 .6@9 .1@8`.slow(8))
   .late(2)
+  .filterWhen(t => t >= 2 && t < 10)
 
 kick: s(`<
         [bd bd - bd bd bd - bd]!2
@@ -96,8 +97,8 @@ hat: s("<hh!4 rd:1!4>").struct("<[1*8]!2 - ->").dtk()
 //   [sd - sd -]
 //   [sd - - - sd - - sd]>`).dtk()
 
-// chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
-//   .dtk().velocity(.5)
+chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
+  .dtk().velocity(.5)
 
 pulse: n("0*8".add("-14,-7")).scale(scale).s("saw").lpf(700).distort("2:.2")
 
@@ -122,10 +123,10 @@ guitar: n(`<
   .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
-// short_lead: note(`-@8
-//          b4 c5 d5 c5@2 b4@6
-//          -@13
-//          `.slow(4))
-//   .wail()
-//   .penv(-.5).pdec(.06)
-//   .pan(.65)
+short_lead: note(`-@8
+         b4 c5 d5 c5@2 b4@6
+         -@13
+         `.slow(4))
+  .wail()
+  .penv(-.5).pdec(.06)
+  .pan(.65)
