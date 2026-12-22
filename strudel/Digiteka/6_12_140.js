@@ -55,12 +55,12 @@ bass: n("-14!16").scale(scale).s("saw").orbit(2)
   .delay(".25 | .5")
   .distort(2)
 
-the_machine: n(irand(24).seg(12)).scale(scale).s("supersaw").orbit(2)
+the_machine: n(irand(24).seg(12).rib(300, 32)).scale(scale).s("supersaw").orbit(2)
   .att(0).rel(0.05).room(1).size(4)
   .fm(20).fmh(.5)
-  .velocity(rand)
-  .pan(rand.seed(1))
-  .degrade()
+  .velocity(rand.seed(3))
+  .degrade().seed(1)
+  .pan(.7)
   .lpf(5600)
 
 
@@ -70,18 +70,6 @@ padding_right: n("7!12").scale(scale).s("saw")
   .att(.01).decay(.25).rel(.125)
   .lpf(5500).lpenv(3)
   .distort(.5).pan(1)
-
-padding_left: n("7!3").scale(scale).s("saw").degradeBy(.85).rib(12,4)
-  .unison(22)
-  .room(.2)
-  .att(.01).decay(.25).rel(.125)
-  .lpf(550).lpenv(1).lpq(25)
-  .distort(.5).pan(0)
-
-// toms_up: s("mt!3 lt!3 mt!3 lt!3".fast(2))
-//   .velocity(rand.range(.75, 1).rib(199, 16).mul("[.7 .9 1.5]*2"))
-//   .pan(".35!3 .9!3 .35!3 .9!3")
-
 
 
 
