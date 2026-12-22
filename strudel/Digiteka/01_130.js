@@ -39,6 +39,7 @@ hat: s("hh!8").bank(bank).lift()
 //   .clip(rand.range(.4,1.2).rib(22,4)) //on off
 
 
+
 guitar: n(`-7!16`)
   .scale(scale).s("supersaw")
   .att(.005).dec(.4).rel(.05)
@@ -46,7 +47,9 @@ guitar: n(`-7!16`)
   .room(.1).roomsize(1).orbit(2)
   .penv(.4).pdec(.03).late(1/56)
   .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
-  .degradeBy(.01)
+  .pan(.15)
+  .superimpose(x => x.late(.008).pan(.85).degradeBy(.001).seed(1))
+  .degradeBy(.001)
 
 saw: n("0!16").scale(scale).s("saw")
   .clip(rand.range(.8,1.2).rib(22,4))
