@@ -34,8 +34,8 @@ snare_ghost: s(`- - - - <[sd:1!2]> -`).swing(4)
   .lift().distort(1)
 
 
-hat: s("hh:4!12").lift().clip(.2)
-  .velocity(rand.range(1,1.5).rib(199, 16).mul("[.7 .9 1.5]*2")).pan(.25)
+hat: s("<hh:4!4 rd!4>!12").lift().clip(.2)
+  .velocity(rand.range(1,1.5).rib(199, 16).mul("[.7 .9 1.5]*2")).pan("<.25!4 .8!4>")
 
 cr: s("<cr -!7>").lift().room(1.5)
 
