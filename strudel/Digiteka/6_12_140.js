@@ -78,6 +78,9 @@ padding_left: n("7!12").scale(scale).s("saw").degrade().rib(12,4)
   .lpf(500).lpenv(2).lpq(12)
   .distort(.5).pan(0)
 
+toms_up: s("mt!3 lt!3 mt!3 lt!3".fast(2))
+  .velocity(rand.range(.75, 1).rib(199, 16).mul("[.7 .9 1.5]*2"))
+  .pan(".35!3 .9!3 .35!3 .9!3")
 
 
 
