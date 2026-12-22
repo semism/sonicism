@@ -33,6 +33,7 @@ Oh, oh
 Oh, oh
 */
 
+
 setcpm(160/4)
 
 const scale = "e:minor";
@@ -102,10 +103,10 @@ chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
 
 pulse: n("0*8".add("-14,-7")).scale(scale).s("saw").lpf(700).distort("2:.2")
 
-piano: n("7*8".add("0")).scale(scale).s("piano")
-       .velocity("[1 .8]*4").clip(1)
-       .room(.2).roomsize(1).orbit(3)
-       .hpf(200).gain(.4)
+piano: n("7*8".add("7,14")).scale(scale).s("piano")
+       .velocity("[1 .8]*4".mul(rand.range(.7,1))).clip(rand.range(.9,1))
+       .room(.2).roomsize(1).orbit(4)
+       .att(0).pan(1)
 
 guitar: n(`<
     [-7,-3,0]*8
@@ -123,10 +124,10 @@ guitar: n(`<
   .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
-short_lead: note(`-@8
-         b4 c5 d5 c5@2 b4@6
-         -@13
-         `.slow(4))
-  .wail()
-  .penv(-.5).pdec(.06)
-  .pan(.65)
+// short_lead: note(`-@8
+//          b4 c5 d5 c5@2 b4@6
+//          -@13
+//          `.slow(4))
+//   .wail()
+//   .penv(-.5).pdec(.06)
+//   .pan(.65)
