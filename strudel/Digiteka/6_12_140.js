@@ -2,7 +2,7 @@ setcpm(140/6)
 
 const scale = "f:minor"
 
-register('lift', (pat) => pat.postgain(1))
+register('lift', (pat) => pat.room(.1))
 
 
 horn: n("-7").scale(scale).s("supersaw")
@@ -29,8 +29,8 @@ snare_accent: s(`- sd:1 - sd:1 - sd:1`)
   .velocity(rand.range(.7, 1).rib(799,16))
   .lift().distort(1)
 
-snare_ghost: s(`- - - - <[sd:1!2] -> -`).swing(4)
-  .velocity(rand.range(.05, .1).rib(799,16))
+snare_ghost: s(`- - - - <[sd:1!2]> -`).swing(4)
+  .velocity(rand.range(.05, .3).rib(799,16))
   .lift().distort(1)
 
 
@@ -55,13 +55,13 @@ bass: n("-14!16").scale(scale).s("saw").orbit(2)
   .delay(".25 | .5")
   .distort(2)
 
-// the_machine: n(irand(24).seg(12)).scale(scale).s("supersaw").orbit(2)
-//   .att(0).rel(0.05).room(1).size(4)
-//   .fm(20).fmh(.5)
-//   .velocity(rand)
-//   .pan(rand.seed(1))
-//   .degrade()
-//   .lpf(5600)
+the_machine: n(irand(24).seg(12)).scale(scale).s("supersaw").orbit(2)
+  .att(0).rel(0.05).room(1).size(4)
+  .fm(20).fmh(.5)
+  .velocity(rand)
+  .pan(rand.seed(1))
+  .degrade()
+  .lpf(5600)
 
 
 padding_right: n("7!12").scale(scale).s("saw")
