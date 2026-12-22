@@ -60,6 +60,6 @@ pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
   .gain(rand.range(.2,.4).rib(22,4)).pan(.65)
 
 subbass: n("0!16".add(-14)).scale(scale).s("sine")
-  .fm(.5).fmh(1.01)
+  .fm(.5).fmh(1.01).att(.05)
   .velocity("[1 .8]*4".mul(rand.range(.9, 1).seed(2)))
   .soft(3)
