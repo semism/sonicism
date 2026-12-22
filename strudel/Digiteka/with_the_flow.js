@@ -1,78 +1,3 @@
-setcpm(160/4)
-
-const scale = "e:minor";
-const bank = "sr16"
-
-register('dtk', x=>x.bank(bank))
-register('wail', x => x
-  .s("saw")
-  .distort(2.5).lpf(2500)
-  .delay(.3).room(.3).gain(.35)
-  .vib(5.5).vibmod(.3))
-
-kick: s(`<
-        [bd bd - bd bd bd - bd]!2
-        [bd bd - bd - bd bd bd]
-        [- bd - bd - bd bd -]>`).dtk()
-
-snare: s("- sd - sd")
-
-cr_left: s("< - - <cr -> ->").dtk().pan(.25).vel(".2 | .3 | .5 | .6")
-cr_right: s("< - - <- cr:2> ->").dtk().pan(.85).vel(".2 | .3 | .5 | .6")
-
-snare: s(`<
-  [- sd - sd]!2
-  [sd sd sd - ]
-  [sd - sd - sd - - sd]>`).dtk()
-
-snare2: s(`<
-  -
-  -
-  [- sd sd -]
-  [sd sd sd -]>`).dtk()
-  .late(1/56)
-
-hat: s("<hh!4 rd:1!4>").struct("<[1*8]!2 - ->").dtk()
-
-pulse: n("0*8".add("-14,-7")).scale(scale).s("saw").lpf(700).distort("2:.2")
-
-
-guitar: n(`<
-    [-7,-3,0]*8
-    [[-7,-3,0]!7 [-5,-1,2]]
-    [[-5,-2,2,5]!7 [-7,-3,0]]
-    [-7,-4,0,3]*8
-  >`)
-  .scale(scale).s("saw")
-  .att(.005).dec(.4).rel(.05)
-  .fm(2).fmh("<.999!2 .998!2>")
-  .distort("5:.2").lpf(1500).pan(.15)
-  .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
-
-
-intro_lead: note(`- - - g4 e5@2 g5
-         e5@6 c5@11
-         b4 c5 d5 c5@2 b4@6
-         c5 e5 f#5@2 g5@6 f#5 e5 
-         b5@9 b5@1.5 b5@1.5 b5 b5@4
-         `.slow(8))
-  .wail()
-  .penv(`0 0 0 0 0@2 -3
-         3@6 4@11
-         0 0 0 0@2 0@6
-         0 0 -2@2 -1@6 0 0
-         0@9 0@1.5 0@1.5 0 0@4`.slow(8))
-  .pdec(`.1@35
-         .1@4 .25@6 .1@19`.slow(8))
-  .late(2)
-
-_short_lead: note(`-@8
-         b4 c5 d5 c5@2 b4@6
-         -@13
-         `.slow(4))
-  .wail()
-  .penv(-.5).pdec(.06)
-  .pan(.65)
 
 /*
 She said, "I'll throw myself away
@@ -107,3 +32,100 @@ Oh, oh
 Oh, oh
 Oh, oh
 */
+
+setcpm(160/4)
+
+const scale = "e:minor";
+const bank = "sr16"
+
+register('dtk', x=>x.bank(bank))
+
+register('wail', x => x
+  .s("saw")
+  .distort(2.5).lpf(2500)
+  .delay(.3).room(.3).gain(.35)
+  .fm(.2).fmh("<4.999!2 5.998!2>")
+  .vib(5.5).vibmod(.3))
+
+// intro_lead: note(`- - - g4 e5@2 g5
+//          e5@6 c5@11
+//          b4 c5 d5 c5@2 b4@6
+//          g4 e5 f#5@2 g5@6 f#5 e5 
+//          b5@9 b5@1.5 b5@1.5 b5 b5@4
+//          `.slow(8))
+//   .wail()
+//   .penv(`0 0 0 0 0@2 -3
+//          3@6 4@11
+//          0 0 0 0@2 0@6
+//          0 0 -2@2 -1@6 0 0
+//          -2@9 0@1.5 0@1.5 0 0@4`.slow(8))
+//   .pdec(`.1@35
+//          .1@4 .4@6 .1@2 .6@9 .1@8`.slow(8))
+//   .late(2)
+
+kick: s(`<
+        [bd bd - bd bd bd - bd]!2
+        [bd bd - bd - bd bd bd]
+        [- bd - bd - bd bd -]>`).dtk()
+
+
+cr_left: s("< - - <cr -> ->").dtk().pan(.25).vel(".2 | .3 | .5 | .6")
+cr_right: s("< - - <- cr:2> ->").dtk().pan(.85).vel(".2 | .3 | .5 | .6")
+
+snare: s(`<
+  [- sd - sd]!2
+  [sd sd sd - ]
+  [sd - sd - sd - - sd]>`).dtk()
+
+snare2: s(`<
+  -
+  -
+  [- sd sd -]
+  [sd sd sd -]>`).dtk()
+  .late(1/56)
+
+hat: s("<hh!4 rd:1!4>").struct("<[1*8]!2 - ->").dtk()
+
+// chorus_kick: s(`<
+//   [bd bd - bd bd bd - bd]!2
+//   [- bd - bd - - - bd]
+//   [- bd - bd - bd bd -]>`).dtk()
+
+// chorus_snare: s(`<
+//   [- sd - sd]!2
+//   [sd - sd -]
+//   [sd - - - sd - - sd]>`).dtk()
+
+// chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
+//   .dtk().velocity(.5)
+
+pulse: n("0*8".add("-14,-7")).scale(scale).s("saw").lpf(700).distort("2:.2")
+
+piano: n("7*8".add("0")).scale(scale).s("piano")
+       .velocity("[1 .8]*4").clip(1)
+       .room(.2).roomsize(1).orbit(3)
+       .hpf(200).gain(.4)
+
+guitar: n(`<
+    [-7,-3,0]*8
+    [[-7,-3,0]!7 [-5,-1,2]]
+    [[-5,-2,2,5]!7 [-7,-3,0]]
+    [-7,-4,0,3]*8
+  >`)
+  .scale(scale).s("saw, gm_overdriven_guitar:2:.2")
+  .att(.005).dec(.4).rel(.05)
+  .fm(1.5).fmh("<.999!2 .998!2>")
+  .distort("5:.2").lpf(2500).pan(.15)
+  .hpf(100)
+  .room(.1).roomsize(1).orbit(2)
+  .penv(.4).pdec(.03)
+  .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
+  .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
+
+short_lead: note(`-@8
+         b4 c5 d5 c5@2 b4@6
+         -@13
+         `.slow(4))
+  .wail()
+  .penv(-.5).pdec(.06)
+  .pan(.65)
