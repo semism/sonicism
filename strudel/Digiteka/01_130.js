@@ -52,11 +52,6 @@ guitar: n(`-7!16`)
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
 
-saw: n("0!16").scale(scale).s("saw")
-  .clip(rand.range(.8,1.2).rib(22,4))
-  .lpf(sine.range(1200, 1800).slow(64)).lpenv(3)
-  .fm(200).fmh(.2).pan(.3)
-  .superimpose(x=>x.pan(1).late(.05))
 
 
 pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
@@ -66,4 +61,5 @@ pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
 
 subbass: n("0!16".add(-14)).scale(scale).s("sine")
   .fm(.5).fmh(1.01)
-  .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(3)
+  .velocity("[1 .8]*4".mul(rand.range(.9, 1).seed(2)))
+  .soft(3)
