@@ -34,7 +34,7 @@ snare_ghost: s(`- - - - <[sd:1!2]> -`).swing(4)
   .lift().distort(1)
 
 
-hat: s("white!12, hh!12").lift().clip(.2)
+hat: s("hh:4!12").lift().clip(.2)
   .velocity(rand.range(1,1.5).rib(199, 16).mul("[.7 .9 1.5]*2")).pan(.25)
 
 cr: s("<cr -!7>").lift().room(1.5)
@@ -70,7 +70,6 @@ padding_right: n("7!12").scale(scale).s("saw")
   .att(.01).decay(.25).rel(.125)
   .lpf(5500).lpenv(3)
   .distort(.5).pan(1)
-
 
 
 
