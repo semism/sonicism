@@ -71,7 +71,7 @@ padding_right: n("7!12").scale(scale).s("saw")
   .lpf(5500).lpenv(3)
   .distort(.5).pan(1)
 
-padding_left: n("7!12").scale(scale).s("saw").degrade().rib(12,4)
+padding_left: n("7!3").scale(scale).s("saw").degradeBy(.85).rib(12,4)
   .unison(22)
   .room(.2)
   .att(.01).decay(.25).rel(.125)
