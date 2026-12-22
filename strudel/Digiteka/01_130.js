@@ -30,13 +30,13 @@ oh: s("- - - -  - - - -  - - <oh> -  - - - -").bank(bank).lift()
 hat: s("hh!8").bank(bank).lift()
   .velocity(rand.range(.5,1).rib(499,16).mul("[.6 .9]*4")).pan(.25)
 
-acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
-  .lpf(300).lpenv(3).lpq(12).lfo({r:.075})
-  .delay(.15)
-  .dec(.4)
-  .velocity(`.4@4 1`)
-  .distort("3:.8")
-  .clip(rand.range(.4,1.2).rib(22,4)) //on off
+// acid: n("0 [0 0] 3 0 3 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
+//   .lpf(300).lpenv(3).lpq(12).lfo({r:.075})
+//   .delay(.15)
+//   .dec(.4)
+//   .velocity(`.4@4 1`)
+//   .distort("3:.8")
+//   .clip(rand.range(.4,1.2).rib(22,4)) //on off
 
 
 guitar: n(`-7!16`)
@@ -64,13 +64,3 @@ subbass: n("0!16".add(-14)).scale(scale).s("sine")
   .fm(.5).fmh(1.01)
   .gain(".1 .3 .2 - .3 .1 .1 .3 - .3 .2 .1").soft(3)
 
-// breaker:n(`
-// 0 - 0 -
-// 4 - - 4
-// - 4 - -
-// 4 - <-!16 4> 4
-// `.add(14))
-//  .scale(scale).s("sine")
-//  .clip(".3 |.5 | .6 | 1 | 1.25 | 1.5".fast(8))
-//  .echo(4, 1/4, .5)
-//  .pan(.7)
