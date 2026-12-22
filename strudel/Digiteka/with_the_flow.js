@@ -47,7 +47,7 @@ register('wail', x => x
   .fm(.2).fmh("<4.999!2 5.998!2>")
   .vib(5.5).vibmod(.3))
 
-_intro_lead: note(`- - - g4 e5@2 g5
+intro_lead: note(`- - - g4 e5@2 g5
          e5@6 c5@11
          b4 c5 d5 c5@2 b4@6
          g4 e5 f#5@2 g5@6 f#5 e5 
