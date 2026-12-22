@@ -47,21 +47,21 @@ register('wail', x => x
   .fm(.2).fmh("<4.999!2 5.998!2>")
   .vib(5.5).vibmod(.3))
 
-// intro_lead: note(`- - - g4 e5@2 g5
-//          e5@6 c5@11
-//          b4 c5 d5 c5@2 b4@6
-//          g4 e5 f#5@2 g5@6 f#5 e5 
-//          b5@9 b5@1.5 b5@1.5 b5 b5@4
-//          `.slow(8))
-//   .wail()
-//   .penv(`0 0 0 0 0@2 -3
-//          3@6 4@11
-//          0 0 0 0@2 0@6
-//          0 0 -2@2 -1@6 0 0
-//          -2@9 0@1.5 0@1.5 0 0@4`.slow(8))
-//   .pdec(`.1@35
-//          .1@4 .4@6 .1@2 .6@9 .1@8`.slow(8))
-//   .late(2)
+_intro_lead: note(`- - - g4 e5@2 g5
+         e5@6 c5@11
+         b4 c5 d5 c5@2 b4@6
+         g4 e5 f#5@2 g5@6 f#5 e5 
+         b5@9 b5@1.5 b5@1.5 b5 b5@4
+         `.slow(8))
+  .wail()
+  .penv(`0 0 0 0 0@2 -3
+         3@6 4@11
+         0 0 0 0@2 0@6
+         0 0 -2@2 -1@6 0 0
+         -2@9 0@1.5 0@1.5 0 0@4`.slow(8))
+  .pdec(`.1@35
+         .1@4 .4@6 .1@2 .6@9 .1@8`.slow(8))
+  .late(2)
 
 kick: s(`<
         [bd bd - bd bd bd - bd]!2
@@ -122,10 +122,10 @@ guitar: n(`<
   .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
-short_lead: note(`-@8
-         b4 c5 d5 c5@2 b4@6
-         -@13
-         `.slow(4))
-  .wail()
-  .penv(-.5).pdec(.06)
-  .pan(.65)
+// short_lead: note(`-@8
+//          b4 c5 d5 c5@2 b4@6
+//          -@13
+//          `.slow(4))
+//   .wail()
+//   .penv(-.5).pdec(.06)
+//   .pan(.65)
