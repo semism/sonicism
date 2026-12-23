@@ -31,7 +31,7 @@ oh: s("- - - -  - - - -  - - <oh> -  - - - -").bank(bank).lift()
 hat: s("hh!8").bank(bank).lift()
   .velocity(rand.range(.5,1).rib(499,16).mul("[.6 .9]*4")).pan(.25)
 
-acid: n("0 [0 0] 2 0 2 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
+acid: n("0 [0 0] 3 0 2 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .lpf(300).lpenv(3).lpq(12).lfo({r:.075})
   .delay(.15)
   .dec(.4)
