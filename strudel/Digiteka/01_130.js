@@ -56,7 +56,7 @@ guitar: n(`-7!16`)
 pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
   .clip(rand.range(.8,1.2).rib(22,4))
   .fm(5).fmh(5.04)
-  .gain(rand.range(.2,.4).rib(22,4)).pan(.65)
+  .gain(rand.range(.4,.7).rib(22,4)).pan(.65)
 
 subbass: n("0!16".add(-14)).scale(scale).s("sine")
   .fm(.5).fmh(1.01).att(.05)
