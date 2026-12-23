@@ -1,6 +1,6 @@
 setcpm(130/4)
 
-const scale = "<b:minor g:minor>"
+const scale = "<b:minor!3 g:minor>"
 const bank = "d70"
 
 register('lift', (pat) => pat.room(.5).size(4).roomfade(.12).postgain(1.3).slow(1))
