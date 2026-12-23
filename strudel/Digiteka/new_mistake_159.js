@@ -124,17 +124,17 @@ guitar: n(`<
   .hpf(100)
   .room(.1).roomsize(1).orbit(2)
   .penv(.4).pdec(.03)
-  .velocity("[1 .8]*4".mul(rand.range(.75, 1)))
-  .late(rand.range(0, .006).segment(8))
+  .velocity("[1 .8]*4".mul(rand.seed(15).range(.75, 1)))
+  .late(rand.seed(10).range(0, .006).segment(8))
   .superimpose(x => x.fmh("<1.01!2 1.02!2>")
     .pan(.85)
     .velocity("[1 .8]*4".mul(rand.seed(50).range(.75, 1)))
     .late(rand.seed(55).range(.003, .012).segment(8)))
 
-// short_lead: note(`-@8
-//          b4 c5 d5 c5@2 b4@6
-//          -@13
-//          `.slow(4))
-//   .wail()
-//   .penv(-.5).pdec(.06)
-//   .pan(.65)
+short_lead: note(`-@8
+         b4 c5 d5 c5@2 b4@6
+         -@13
+         `.slow(4))
+  .wail()
+  .penv(-.5).pdec(.06)
+  .pan(.65)
