@@ -5,6 +5,7 @@ const bank = "d70"
 
 register('lift', (pat) => pat.room(.5).size(4).roomfade(.12).postgain(1.3).slow(1))
 
+
 kick: s(`
          bd - bd -
          - - - - 
@@ -52,11 +53,9 @@ guitar: n(`-7!16`)
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
 
-
-
 pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
   .clip(rand.range(.8,1.2).rib(22,4))
-  .fm(5).fmh(5.04).clip(.4)
+  .fm(5).fmh(5.04)
   .gain(rand.range(.2,.4).rib(22,4)).pan(.65)
 
 subbass: n("0!16".add(-14)).scale(scale).s("sine")
