@@ -101,8 +101,8 @@ hat: s("<hh!4 rd:1!4>").struct("<[1*8]!2 - ->").dtk()
 //   [sd - sd -]
 //   [sd - - - sd - - sd]>`).dtk()
 
-chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
-  .dtk().velocity(.5)
+// chorus_crash: s("<[cr*4]!2 [cr - cr -] [- - cr -]>")
+//   .dtk().velocity(.5)
 
 pulse: n("0*8".add("-14,-7")).scale(scale).s("saw").lpf(700).distort("2:.2")
 
@@ -124,8 +124,12 @@ guitar: n(`<
   .hpf(100)
   .room(.1).roomsize(1).orbit(2)
   .penv(.4).pdec(.03)
-  .velocity("[1 .8]*4".mul(rand.range(.9, 1)))
-  .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
+  .velocity("[1 .8]*4".mul(rand.range(.75, 1)))
+  .late(rand.range(0, .006).segment(8))
+  .superimpose(x => x.fmh("<1.01!2 1.02!2>")
+    .pan(.85)
+    .velocity("[1 .8]*4".mul(rand.seed(50).range(.75, 1)))
+    .late(rand.seed(55).range(.003, .012).segment(8)))
 
 // short_lead: note(`-@8
 //          b4 c5 d5 c5@2 b4@6
