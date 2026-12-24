@@ -15,11 +15,9 @@
 // Kom ardh ktau vec
 // Tva plotsoj kushtet
 // Une nuk jom si ju
-// Rroj ni chind vjet
+// Une du pushtet
 // Une nuk jom si taj
 // De bojsh grushtshtet
-
-
 
 setcpm(154/3.5)
 
@@ -27,8 +25,8 @@ const scale = "e:minor"
 
 register('drm', x=>x.room(.2).size(4))
 
-kick: s("bd bd - - - - bd").drm()
-snare: s("- - - sd - sd -").drm()
+kick: s("bd bd bd - - - bd").drm()
+snare: s("- sd:1 - sd - sd -").drm()
   .speed(.7)
   .velocity(rand.range(.9,1.3).seed(5))
   // .superimpose(x=>x.speed(.8).late(1/56))
@@ -50,7 +48,7 @@ guitar: note(`<
   [0,4]!10
   [0,1,4]!2
   [-2,2]!2
- <[-1,3]!4 [0,2]!3 [-3,1]>!10
+ <[0,2]!4 [-1,3]!3 [-3,1]>!10
   [0,1,4]!2
   [-2,2]!2
 >*7`.add(-7))
