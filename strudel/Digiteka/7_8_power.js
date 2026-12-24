@@ -15,9 +15,11 @@
 // Kom ardh ktau vec
 // Tva plotsoj kushtet
 // Une nuk jom si ju
-// Une du pushtet
+// Rroj ni chind vjet
 // Une nuk jom si taj
 // De bojsh grushtshtet
+
+
 
 setcpm(154/3.5)
 
