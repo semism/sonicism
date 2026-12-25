@@ -19,6 +19,21 @@
 // Une nuk jom si taj
 // De bojsh grushtshtet
 
+
+// thom sa shom kom paj sot
+// sa i etet jom
+
+// thom sa shom buk ha plot
+// sa i unet jom
+
+// thom sa shom pun kom sos
+// sa i manget jom
+
+// thom sa shom drit shof kot
+// prap i verber jom
+
+
+
 setcpm(154/3.5)
 
 const scale = "e:minor"
@@ -67,4 +82,3 @@ guitar: note(`<
     .pan(.85).lpf(1800)
     .velocity("1 .8 .8 1 .8 1 .8".mul(rand.seed(50).range(.75, 1)))
     .late(rand.seed(55).range(.003, .012).segment(8)))
-
