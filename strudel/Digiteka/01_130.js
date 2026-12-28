@@ -40,7 +40,7 @@ acid: n("0 [0 0] 3 0 2 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .clip(rand.range(.4,1.2).rib(22,4)) //on off
 
 
-guitar: n(`-7!16`)
+guitar: n("[0,4]!16".add(-7))
   .scale(scale).s("saw")
   .att(.005).dec(.4).rel(.05)
   .fm(1.2).fmh("<.999!2 .998!2>")
@@ -52,10 +52,11 @@ guitar: n(`-7!16`)
   .superimpose(x => x.fmh("<1.01!2 1.02!2>").late(.008).pan(.85))
 
 
-pulse: n("0!16".late(.01)).scale(scale).s("supersaw")
+pulse: n("[0,4]!16".late(.01)).scale(scale).s("supersaw")
   .clip(rand.range(.8,1.2).rib(22,4))
   .fm(5).fmh(5.04)
   .gain(rand.range(.4,.7).rib(22,4)).pan(.65)
+
 
 subbass: n("0!16".add(-14)).scale(scale).s("sine")
   .fm(.5).fmh(1.01).att(.05)
