@@ -1,78 +1,84 @@
-setcpm(140/6)
+//bam bam bam bam bam bam bam ba ba bam
+//bababa bam bam
 
-const scale = "f:minor"
+//i etet jom
+//uj kom plot
+ 
+//i unet jom
+//buk kom plot
 
-register('lift', (pat) => pat.room(.1))
+//i erret jom
+//ah drit kom kot
 
-
-horn: n("-7").scale(scale).s("supersaw")
-  .unison(22)
-  .room(.2)
-  .fm(2).fmh(1)
-  .distort(.5).pan(.5).lfo()
-
-the_earth: n("-14!12").scale(scale).s("supersaw")
-  .unison(22).fm(2).fmh(1)
-  .att(0).rel(0.05).room(1).size(4).scope()
-
-
-kick: s(`
-         bd - - -
-         - - - - 
-         bd - bd -
-         - - - -
-         bd - - -
-         - - - -
-         `).lift().distort(1).duck(2)
-
-snare_accent: s(`- sd:1 - sd:1 - sd:1`)
-  .velocity(rand.range(.7, 1).rib(799,16))
-  .lift().distort(1)
-
-snare_ghost: s(`- - - - <[sd:1!2]> -`).swing(4)
-  .velocity(rand.range(.05, .3).rib(799,16))
-  .lift().distort(1)
+// Une nuk jom si ju
+// Une du pushtet
+// Kom ardh ktau vec
+// Tva plotsoj kushtet
+// Une nuk jom si ju
+// Une du pushtet
+// Une nuk jom si taj
+// De bojsh grushtshtet
 
 
-hat: s("<hh:4!4 rd!4>!12").lift().clip(.2)
-  .velocity(rand.range(1,1.5).rib(199, 16).mul("[.7 .9 1.5]*2")).pan("<.25!4 .8!4>")
+// thom sa shom kom paj sot
+// sa i etet jom
 
-cr: s("<cr -!7>").lift().room(1.5)
+// thom sa shom buk ha plot
+// sa i unet jom
 
-computer: n("7!12").scale(scale).s("saw")
-  .unison(22)
-  .lpf(250).lpenv(2)
-  .delay(.25).fm(22).fmh(.125)
-  .velocity(rand.range(.2,1).rib(200, 16))
-  .room(.5)
-  .distort(1.5)
-  .pan(.6)
+// thom sa shom pun kom sos
+// sa i manget jom
 
-bass: n("-14!16").scale(scale).s("saw").orbit(2)
-  .unison(22)
-  .room(.2)
-  .lpf(250).att(.01).decay(.25).rel(.125)
-  .delay(".25 | .5")
-  .distort(2)
-
-the_machine: n("0!12".struct("x@5 - x@2 - x@3").add(0))
-  .scale(scale).s("supersaw").orbit(2)
-  .att(0).rel(0.05).room(1).size(4)
-  .fm(20).fmh(.5)
-  .velocity(rand.range(.5,1).rib(32,4).seed(3))
-  .degrade().seed(1)
-  .pan(rand.rib(32,4).seed(2))
-  .lpf(5600)
-
-
-padding_right: n("7!12").scale(scale).s("saw")
-  .unison(22)
-  .room(.2)
-  .att(.01).decay(.25).rel(.125)
-  .lpf(5500).lpenv(3)
-  .distort(.5).pan(1)
+// thom sa shom drit shof kot
+// prap i verber jom
 
 
 
+setcpm(154/3.5)
 
+const scale = "e:minor"
 
+register('drm', x=>x.room(.2).size(4))
+
+kick: s("bd bd bd - - - bd").drm()
+snare: s("- sd:1 - sd - sd -").drm()
+  .speed(.7)
+  .velocity(rand.range(.9,1.3).seed(5))
+  // .superimpose(x=>x.speed(.8).late(1/56))
+
+hat: s("<hh!16 rd!16>").struct("x!7").drm()
+  .pan("<.25!16 .75!16>").drm()
+  .velocity(".8 .8 1 .8 .8 1 .8".mul(rand.seed(44).range(.6, .8))).drm()
+cr: s("<cr -!7> - - - - - -").drm()
+  .speed(.8).lpf(5000).pan(.2)
+  .superimpose(x=>x.lpf(5000).speed(.7).pan(.9).late(.005))
+
+bass: n("<0!12 5!2 <0!4 6!3 4>!10 0!2 5!2>*7".add(-14)).scale(scale).s("supersaw")
+.lpf(110).lpenv(2).soft(2.5)
+.att(0.016).rel(.15).fm(2).fmh(.99).detune(.5)
+.room(.4)
+.velocity("1 .8 .8 1 .8 1 .8".mul(rand.seed(12).range(.75, 1)))
+
+guitar: note(`<
+  [0,4]!10
+  [0,1,4]!2
+  [-2,2]!2
+ <[0,2]!4 [-1,3]!3 [-3,1]>!10
+  [0,1,4]!2
+  [-2,2]!2
+>*7`.add(-7))
+  .scale(scale)
+  .s("supersaw")
+  .att(.005).dec(.4).rel(.05)
+  .fm(1.5).fmh("<.999!2 .998!2>")
+  .distort("5:.2").lpf(800).pan(.15)
+  .hpf(100)
+  .room(.1).roomsize(1).orbit(2)
+  .penv(.4).pdec(.03)
+  .velocity("1 .8 .8 1 .8 1 .8".mul(rand.seed(15).range(.75, 1)))
+  .late(rand.seed(10).range(0, .006).segment(8))
+  .mask("<1!15 0>")
+  .superimpose(x => x.fmh("<1.01!2 1.02!2>")
+    .pan(.85).lpf(1800)
+    .velocity("1 .8 .8 1 .8 1 .8".mul(rand.seed(50).range(.75, 1)))
+    .late(rand.seed(55).range(.003, .012).segment(8)))
