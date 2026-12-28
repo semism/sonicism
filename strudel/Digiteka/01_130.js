@@ -37,7 +37,7 @@ acid: n("0 [0 0] 3 0 2 7 0 7".fast(2).add(-14)).scale(scale).s("saw")
   .dec(.4)
   .velocity(`.4@4 1`)
   .distort("3:.8")
-  .clip(rand.range(.4,1.2).rib(22,4)) //on off
+  // .clip(rand.range(.4,1.2).rib(22,4)) //on off
 
 
 guitar: n("[0,4]!16".add(-7))
