@@ -1,4 +1,33 @@
-setcpm(140/6)
+//meri kit 
+//mbaje mend so nuk o per taj
+//kjo dynja
+
+
+
+
+//shaum e du
+//kompjuterin tem
+
+//komjuteri mkallxon ku shkojn qeret
+//kompjuteri mkallxon ku tshkoj un
+//kompjuteri mkallxon ku mbrojn njerzit
+//komjuteri msosen pun
+
+//kompjuteri ma bon qifin
+//komjuteri mngjon
+//mledhaton
+//mve nxhum
+//mkendon
+//kompjuteri mnjef
+//kompjuteri mi din epshet
+//kompjuteri mi qetson nervat
+//ma hek ankthin
+//mpranon si xhi jom
+//kompjuteri mshqetson
+
+
+
+setcpm(140/4)
 
 const scale = "f:minor"
 
@@ -11,35 +40,27 @@ horn: n("-7").scale(scale).s("supersaw")
   .fm(2).fmh(1)
   .distort(.5).pan(.5).lfo()
 
-the_earth: n("-14!12").scale(scale).s("supersaw")
+the_earth: n("-14!8").scale(scale).s("supersaw")
   .unison(22).fm(2).fmh(1)
   .att(0).rel(0.05).room(1).size(4).scope()
 
+kick: s("<bd -!3 bd bd -!2 bd -!3>*8")
+  .lift().distort(1).duck(2)
 
-kick: s(`
-         bd - - -
-         - - - - 
-         bd - bd -
-         - - - -
-         bd - - -
-         - - - -
-         `).lift().distort(1).duck(2)
-
-snare_accent: s(`- sd:1 - sd:1 - sd:1`)
+snare_accent: s("- sd:1 - sd:1")
   .velocity(rand.range(.7, 1).rib(799,16))
   .lift().distort(1)
 
-snare_ghost: s(`- - - - <[sd:1!2]> -`).swing(4)
+snare_ghost: s("<-!17 sd:1!2 -!5>*16")
   .velocity(rand.range(.05, .3).rib(799,16))
   .lift().distort(1)
 
-
-hat: s("<hh:4!4 rd!4>!12").lift().clip(.2)
+hat: s("<hh:4!4 rd!4>!8").lift().clip(.2)
   .velocity(rand.range(1,1.5).rib(199, 16).mul("[.7 .9 1.5]*2")).pan("<.25!4 .8!4>")
 
 cr: s("<cr -!7>").lift().room(1.5)
 
-computer: n("7!12").scale(scale).s("saw")
+computer: n("7!8").scale(scale).s("saw")
   .unison(22)
   .lpf(250).lpenv(2)
   .delay(.25).fm(22).fmh(.125)
@@ -48,14 +69,14 @@ computer: n("7!12").scale(scale).s("saw")
   .distort(1.5)
   .pan(.6)
 
-bass: n("<0!7 3!1 2!8 -1!7 3!1 1!8>*12".add(-14)).scale(scale).s("saw").orbit(2)
+bass: n("<0!7 3!1 2!8 -1!7 3!1 1!8>*8".add(-14)).scale(scale).s("saw").orbit(2)
   .unison(22)
   .room(.2)
   .lpf(250).att(.02).decay(.35).rel(.25)
   .delay(".125")
   .distort(1.4)
 
-the_machine: n("0!12".struct("x@5 - x@2 - x@3").add(0))
+the_machine: n("0!8".struct("x@5 - x@2 - x@3").add(0))
   .scale(scale).s("supersaw").orbit(2)
   .att(0).rel(0.05).room(1).size(4)
   .fm(20).fmh(.5)
@@ -65,7 +86,7 @@ the_machine: n("0!12".struct("x@5 - x@2 - x@3").add(0))
   .lpf(5600)
 
 
-padding_right: n("7!12").scale(scale).s("saw")
+padding_right: n("7!8").scale(scale).s("saw")
   .unison(22)
   .room(.2)
   .att(.01).decay(.25).rel(.125)
@@ -77,6 +98,11 @@ strum: n(`<
 [0,2,4]!8
 [-1,3]!7 [0,3,4]!1
 [-1,1,3]!8
->*12`).scale(scale).s("supersaw")
+>*8`).scale(scale).s("supersaw")
 .soft(1)
 .delay(.25)
+
+
+/*
+
+*/
