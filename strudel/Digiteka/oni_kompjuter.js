@@ -7,22 +7,25 @@
 
 //shaum e du
 //kompjuterin tem
+//mkallxon ku shkojn qeret
 
-//komjuteri mkallxon ku shkojn qeret
+//kompjuteri mkallxon xhi mbrojn njerzit
 //kompjuteri mkallxon ku tshkoj un
-//kompjuteri mkallxon ku mbrojn njerzit
 //komjuteri msosen pun
-
 //kompjuteri ma bon qifin
+//kur skom kuj ti foli
+
 //komjuteri mngjon
-//mledhaton
-//mve nxhum
-//mkendon
+//mledhaton mve nxhum
+//mperkunden mkendon
+
 //kompjuteri mnjef
 //kompjuteri mi din epshet
-//kompjuteri mi qetson nervat
-//ma hek ankthin
 //mpranon si xhi jom
+
+//e harroj nesrin e harroj vitin
+//kompjuteri nervat mi qetson
+
 //kompjuteri mshqetson
 
 
@@ -102,7 +105,3 @@ strum: n(`<
 .soft(1)
 .delay(.25)
 
-
-/*
-
-*/
