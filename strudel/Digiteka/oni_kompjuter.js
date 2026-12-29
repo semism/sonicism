@@ -13,7 +13,7 @@
 //kompjuteri mkallxon ku tshkoj un
 //komjuteri msosen pun
 //kompjuteri ma bon qifin
-//kur skom kuj ti foli
+//me spat njer per muhabet
 
 //komjuteri mngjon
 //mledhaton mve nxhum
