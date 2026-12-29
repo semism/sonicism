@@ -2,14 +2,11 @@
 //mbaje mend so nuk o per taj
 //kjo dynja
 
-
-
-
 //shaum e du
 //kompjuterin tem
 //mkallxon ku shkojn qeret
 
-//kompjuteri mkallxon xhi mbrojn njerzit
+//kompjuteri mkallxon xhi mbrojn
 //kompjuteri mkallxon ku tshkoj un
 //komjuteri msosen pun
 //kompjuteri ma bon qifin
@@ -27,7 +24,6 @@
 //kompjuteri nervat mi qetson
 
 //kompjuteri mshqetson
-
 
 
 setcpm(140/4)
